@@ -10,3 +10,6 @@ data/
 cache/
 *.sqlite
 results/traces.jsonl
+
+CLAUDE.md
+.claude/
